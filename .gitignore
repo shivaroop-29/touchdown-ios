@@ -1,0 +1,20 @@
+# Xcode
+DerivedData/
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+xcuserdata/
+Detoura.xcodeproj/xcuserdata/
+Detoura.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Build artifacts
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# CocoaPods
+Pods/
+
+# macOS
+.DS_Store
